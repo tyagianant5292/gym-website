@@ -14,10 +14,11 @@ export default function Hero() {
         sizes="100vw"
         className="absolute inset-0 -z-30 object-cover"
       />
-      {/* Dark overlays so headline stays readable over the photo */}
-      <div className="absolute inset-0 -z-20 bg-background/70" />
-      <div className="absolute inset-0 -z-20 bg-gradient-to-r from-background via-background/90 to-background/40" />
-      <div className="absolute inset-0 -z-20 bg-gradient-to-t from-background via-transparent to-background/60" />
+      {/* Overlays: dark enough on the left for readable text, but the gym
+          photo stays clearly visible on the right. */}
+      <div className="absolute inset-0 -z-20 bg-background/30" />
+      <div className="absolute inset-0 -z-20 bg-gradient-to-r from-background via-background/75 to-transparent" />
+      <div className="absolute inset-0 -z-20 bg-gradient-to-t from-background via-transparent to-background/20" />
       <div
         className="absolute inset-0 -z-10 opacity-80"
         style={{
