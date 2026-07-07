@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Anton } from "next/font/google";
 import "./globals.css";
-import { site } from "@/lib/site";
+import { site, baseUrl } from "@/lib/site";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -17,20 +17,19 @@ const anton = Anton({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://tigergym.ae"),
+  metadataBase: new URL(baseUrl),
   title: {
     default: `${site.name} — Gym in ${site.city}`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
   keywords: [
-    "Tiger Gym",
     "gym Abu Dhabi",
     "24 hour gym Abu Dhabi",
-    "bodybuilding gym Abu Dhabi",
-    "Al Hisn gym",
-    "Mussafah gym",
+    "fitness gym Abu Dhabi",
+    "strength training Abu Dhabi",
     "personal trainer Abu Dhabi",
+    "GYM by infinityagi",
   ],
   openGraph: {
     title: `${site.name} — Gym in ${site.city}`,

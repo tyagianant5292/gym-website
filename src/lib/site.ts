@@ -4,6 +4,12 @@
 //  karne ke liye bas is file ko edit karo — pura site update ho jayega.
 // ─────────────────────────────────────────────────────────────
 
+// Canonical site URL — Vercel pe production domain se auto set hota hai,
+// local pe localhost. Custom domain add karo to yahan hardcode kar dena.
+export const baseUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : "http://localhost:3000";
+
 export const site = {
   name: "GYM by infinityagi",
   brandLead: "GYM",
@@ -21,8 +27,8 @@ export const site = {
   // Jahan contact form ki inquiries email honi chahiye (owner ka inbox):
   notifyEmail: "info@infinityagi.com",
   socials: {
-    instagram: "https://instagram.com/infinityagi",
-    facebook: "https://facebook.com/infinityagi",
+    instagram: "https://instagram.com/fitinfinityagi",
+    facebook: "https://facebook.com/fitinfinityagi",
     googleMaps:
       "https://www.google.com/maps/search/?api=1&query=gym+Abu+Dhabi",
     googleReviews:

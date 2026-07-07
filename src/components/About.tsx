@@ -21,7 +21,7 @@ export default function About() {
               we&apos;ve got the equipment and the people to get you there.
             </p>
             <p className="mt-4 text-lg text-muted">
-              Three locations across {site.city}, with our Al Hisn main branch open{" "}
+              Three locations across {site.city}, with our main branch open{" "}
               <span className="font-semibold text-foreground">24 hours a day</span> so
               your schedule is never an excuse.
             </p>

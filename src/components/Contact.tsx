@@ -189,7 +189,7 @@ export default function Contact() {
                   {status === "submitting" ? "Sending…" : "Claim Free Session"}
                 </button>
                 <p className="text-center text-xs text-muted">
-                  By submitting you agree to be contacted by Tiger Gym.
+                  By submitting you agree to be contacted by {site.name}.
                 </p>
               </form>
             )}

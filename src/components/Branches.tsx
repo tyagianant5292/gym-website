@@ -26,7 +26,7 @@ export default function Branches() {
                 }`}
               >
                 <div className="flex items-center justify-between">
-                  <h3 className="text-xl font-semibold">Tiger Gym — {b.name}</h3>
+                  <h3 className="text-xl font-semibold">{b.name}</h3>
                   {b.highlight && (
                     <span className="rounded-full bg-brand px-2.5 py-1 text-xs font-bold text-black">
                       24/7

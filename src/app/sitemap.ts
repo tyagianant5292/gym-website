@@ -1,9 +1,10 @@
 import type { MetadataRoute } from "next";
+import { baseUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: "https://tigergym.ae",
+      url: baseUrl,
       changeFrequency: "monthly",
       priority: 1,
     },

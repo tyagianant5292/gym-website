@@ -82,7 +82,7 @@ function renderHtml(d: Inquiry) {
 
 function renderText(d: Inquiry) {
   return [
-    "New Tiger Gym inquiry",
+    `New ${site.name} inquiry`,
     "----------------------",
     `Name:    ${d.name}`,
     `Phone:   ${d.phone}`,

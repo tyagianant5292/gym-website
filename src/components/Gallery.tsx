@@ -32,7 +32,7 @@ export default function Gallery() {
             className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-2.5 text-sm font-semibold transition-colors hover:border-brand hover:text-brand"
           >
             <InstagramIcon className="h-4 w-4" />
-            @tigergym_uae
+            @fitinfinityagi
           </a>
         </Reveal>
 
