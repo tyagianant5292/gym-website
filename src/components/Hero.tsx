@@ -30,16 +30,16 @@ export default function Hero() {
             className="reveal mt-6 font-display text-6xl leading-[0.92] sm:text-7xl lg:text-8xl"
             style={{ animationDelay: "80ms" }}
           >
-            Train Like a<br />
-            <span className="text-gradient">Predator.</span>
+            Train Hard.<br />
+            <span className="text-gradient">Get Results.</span>
           </h1>
 
           <p
             className="reveal mt-6 max-w-xl text-lg text-muted"
             style={{ animationDelay: "160ms" }}
           >
-            {site.name} is {site.city}&apos;s hardcore strength &amp; bodybuilding
-            gym. Heavy iron, serious coaching, zero excuses.{" "}
+            {site.name} is a modern strength &amp; fitness gym in {site.city}.
+            Premium equipment, serious coaching, zero excuses.{" "}
             <span className="font-semibold text-brand">{site.tagline}.</span>
           </p>
 

@@ -13,7 +13,7 @@ import type { Inquiry } from "./db";
 const apiKey = process.env.BREVO_API_KEY;
 
 const FROM_EMAIL = process.env.NOTIFY_FROM_EMAIL ?? site.notifyEmail;
-const FROM_NAME = process.env.NOTIFY_FROM_NAME ?? "Tiger Gym Website";
+const FROM_NAME = process.env.NOTIFY_FROM_NAME ?? site.name;
 const TO_EMAIL = process.env.NOTIFY_TO ?? site.notifyEmail;
 
 export const emailEnabled = Boolean(apiKey);
@@ -24,7 +24,7 @@ export async function sendInquiryEmail(data: Inquiry): Promise<void> {
     return;
   }
 
-  const subject = `🐯 New lead: ${data.name}${data.plan ? ` (${data.plan})` : ""}`;
+  const subject = `💪 New lead: ${data.name}${data.plan ? ` (${data.plan})` : ""}`;
 
   const res = await fetch("https://api.brevo.com/v3/smtp/email", {
     method: "POST",
@@ -62,7 +62,7 @@ function renderHtml(d: Inquiry) {
 <html><body style="margin:0;background:#f4f4f5;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;padding:24px">
   <div style="max-width:520px;margin:0 auto;background:#fff;border-radius:16px;overflow:hidden;border:1px solid #e4e4e7">
     <div style="background:#0a0a0b;padding:20px 28px">
-      <span style="color:#f97316;font-size:20px;font-weight:800;letter-spacing:.5px">TIGER GYM</span>
+      <span style="color:#f97316;font-size:20px;font-weight:800;letter-spacing:.5px">${escapeHtml(site.name).toUpperCase()}</span>
       <div style="color:#a1a1aa;font-size:12px;margin-top:2px">New website inquiry</div>
     </div>
     <div style="padding:24px 28px">

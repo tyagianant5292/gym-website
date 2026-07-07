@@ -19,7 +19,7 @@ const anton = Anton({
 export const metadata: Metadata = {
   metadataBase: new URL("https://tigergym.ae"),
   title: {
-    default: `${site.name} — Hardcore Gym in ${site.city}`,
+    default: `${site.name} — Gym in ${site.city}`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     "personal trainer Abu Dhabi",
   ],
   openGraph: {
-    title: `${site.name} — Hardcore Gym in ${site.city}`,
+    title: `${site.name} — Gym in ${site.city}`,
     description: site.description,
     type: "website",
     locale: "en_AE",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} — Hardcore Gym in ${site.city}`,
+    title: `${site.name} — Gym in ${site.city}`,
     description: site.description,
   },
   icons: { icon: "/favicon.ico" },

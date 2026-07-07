@@ -43,7 +43,6 @@ const localBusinessJsonLd = {
   telephone: site.primaryPhone,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Al Hisn - W4",
     addressLocality: "Abu Dhabi",
     addressCountry: "AE",
   },

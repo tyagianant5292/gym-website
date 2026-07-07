@@ -42,8 +42,11 @@ export default function Navbar() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3.5 sm:px-8">
         <a href="#top" className="flex items-center gap-2.5 group">
           <Logo />
-          <span className="font-display text-xl leading-none tracking-wide">
-            Tiger<span className="text-brand">Gym</span>
+          <span className="flex items-baseline gap-1.5">
+            <span className="font-display text-xl leading-none tracking-wide">
+              {site.brandLead}
+            </span>
+            <span className="text-sm font-medium text-brand">{site.brandAccent}</span>
           </span>
         </a>
 

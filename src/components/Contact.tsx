@@ -1,8 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { site } from "@/lib/site";
-import { plans } from "@/lib/site";
+import { site, plans, ptPlans, branches } from "@/lib/site";
 import { PhoneIcon, WhatsappIcon, PinIcon } from "./Icons";
 
 type Status = "idle" | "submitting" | "success" | "error";
@@ -90,7 +89,7 @@ export default function Contact() {
                 </span>
                 <span>
                   <span className="block text-sm text-muted">Main branch</span>
-                  <span className="font-semibold">Al Hisn - W4, {site.city}</span>
+                  <span className="font-semibold">{branches[0].area}</span>
                 </span>
               </a>
             </div>
@@ -107,8 +106,8 @@ export default function Contact() {
                 </div>
                 <h3 className="mt-6 font-display text-3xl">You&apos;re in!</h3>
                 <p className="mt-3 max-w-sm text-muted">
-                  Thanks for reaching out. The Tiger Gym team will call you back shortly
-                  to set up your free session. See you on the floor. 🐯
+                  Thanks for reaching out. Our team will call you back shortly to set
+                  up your free session. See you on the floor. 💪
                 </p>
                 <button
                   onClick={() => setStatus("idle")}
@@ -154,7 +153,11 @@ export default function Contact() {
                         {p.name} — AED {p.price}
                       </option>
                     ))}
-                    <option value="Personal Training">Personal Training</option>
+                    {ptPlans.map((p) => (
+                      <option key={p.name} value={p.name}>
+                        {p.name} — AED {p.price}
+                      </option>
+                    ))}
                     <option value="Just a tour">Just a tour / info</option>
                   </select>
                 </div>

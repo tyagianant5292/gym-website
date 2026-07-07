@@ -13,8 +13,11 @@ export default function Footer() {
                   <path d="M4 4l3 2 2-2 1 3 2-2 2 2 1-3 2 2 3-2-1.5 6c1 1 1.5 2.3 1.5 3.7C22 17 18.4 20 12 20S2 17 2 13.7C2 12.3 2.5 11 3.5 10L4 4Zm4.5 9a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm7 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2ZM12 17c1.5 0 2.5-.6 3-1.5-2-.6-4-.6-6 0 .5.9 1.5 1.5 3 1.5Z" />
                 </svg>
               </span>
-              <span className="font-display text-xl">
-                Tiger<span className="text-brand">Gym</span>
+              <span className="flex items-baseline gap-1.5">
+                <span className="font-display text-xl">{site.brandLead}</span>
+                <span className="text-sm font-medium text-brand">
+                  {site.brandAccent}
+                </span>
               </span>
             </div>
             <p className="mt-4 max-w-sm text-muted">{site.description}</p>

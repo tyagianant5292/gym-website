@@ -1,57 +1,61 @@
 // ─────────────────────────────────────────────────────────────
-//  Tiger Gym — central site data.
-//  Yahan sab kuch ek jagah hai. Prices / phone / address change
+//  GYM by infinityagi — central site data.
+//  Yahan sab kuch ek jagah hai. Prices / phone / trainers change
 //  karne ke liye bas is file ko edit karo — pura site update ho jayega.
 // ─────────────────────────────────────────────────────────────
 
 export const site = {
-  name: "Tiger Gym",
-  tagline: "No Pain No Gain",
+  name: "GYM by infinityagi",
+  brandLead: "GYM",
+  brandAccent: "by infinityagi",
+  tagline: "Train Hard, Get Results",
   city: "Abu Dhabi",
   description:
-    "Abu Dhabi's hardcore strength & bodybuilding gym. 24/7 access, heavy iron, expert coaching. Walk in a beginner, walk out a beast.",
+    "A modern strength & fitness gym in Abu Dhabi. 24/7 access, premium equipment and expert coaching. Come train with us.",
   rating: 4.1,
   reviewCount: 168,
-  primaryPhone: "+971 2 553 7882",
-  primaryPhoneHref: "tel:+97125537882",
-  whatsapp: "+971 52 689 1869",
-  whatsappHref: "https://wa.me/971526891869",
-  // Jahan contact form ki inquiries email honi chahiye (gym owner ka inbox):
-  notifyEmail: "tigergym_uae@gmail.com",
+  primaryPhone: "+971 54 710 0000",
+  primaryPhoneHref: "tel:+971547100000",
+  whatsapp: "+971 54 710 0000",
+  whatsappHref: "https://wa.me/971547100000",
+  // Jahan contact form ki inquiries email honi chahiye (owner ka inbox):
+  notifyEmail: "info@infinityagi.com",
   socials: {
-    instagram: "https://instagram.com/tigergym_uae",
-    facebook: "https://facebook.com/people/Tiger-Gym-Tourist-Club",
-    googleMaps: "https://www.google.com/maps/search/?api=1&query=Tiger+Gym+Al+Hisn+Abu+Dhabi",
-    googleReviews: "https://www.google.com/maps/search/?api=1&query=Tiger+Gym+Abu+Dhabi",
+    instagram: "https://instagram.com/infinityagi",
+    facebook: "https://facebook.com/infinityagi",
+    googleMaps:
+      "https://www.google.com/maps/search/?api=1&query=gym+Abu+Dhabi",
+    googleReviews:
+      "https://www.google.com/maps/search/?api=1&query=gym+Abu+Dhabi",
   },
 } as const;
 
 export const branches = [
   {
-    name: "Al Hisn (Main)",
-    area: "Al Hisn - W4, Abu Dhabi",
+    name: "Main Branch",
+    area: "Abu Dhabi, UAE",
     hours: "Open 24 Hours",
-    phone: "+971 2 553 7882",
-    phoneHref: "tel:+97125537882",
-    maps: "https://www.google.com/maps/search/?api=1&query=Tiger+Gym+Al+Hisn+W4+Abu+Dhabi",
+    phone: "+971 54 710 0000",
+    phoneHref: "tel:+971547100000",
+    maps: "https://www.google.com/maps/search/?api=1&query=gym+Abu+Dhabi",
     highlight: true,
   },
   {
-    name: "Tourist Club",
-    area: "Tourist Club Area, Abu Dhabi",
-    hours: "11:00 AM – 12:00 AM",
-    phone: "+971 52 689 1869",
-    phoneHref: "tel:+971526891869",
-    maps: "https://www.google.com/maps/search/?api=1&query=Tiger+Gym+Tourist+Club+Abu+Dhabi",
+    name: "Branch 2",
+    area: "Abu Dhabi, UAE",
+    hours: "6:00 AM – 12:00 AM",
+    phone: "+971 54 710 0000",
+    phoneHref: "tel:+971547100000",
+    maps: "https://www.google.com/maps/search/?api=1&query=gym+Abu+Dhabi",
     highlight: false,
   },
   {
-    name: "Mussafah",
-    area: "Mussafah, Abu Dhabi",
-    hours: "6:00 AM – 12:00 AM",
-    phone: "+971 52 689 1869",
-    phoneHref: "tel:+971526891869",
-    maps: "https://www.google.com/maps/search/?api=1&query=Tiger+Gym+Mussafah+Abu+Dhabi",
+    name: "Branch 3",
+    area: "Abu Dhabi, UAE",
+    hours: "11:00 AM – 12:00 AM",
+    phone: "+971 54 710 0000",
+    phoneHref: "tel:+971547100000",
+    maps: "https://www.google.com/maps/search/?api=1&query=gym+Abu+Dhabi",
     highlight: false,
   },
 ] as const;
@@ -60,7 +64,7 @@ export const facilities = [
   {
     icon: "dumbbell",
     title: "Free Weights Zone",
-    desc: "Full range of dumbbells up to 60kg, Olympic barbells, power racks and platforms for serious lifting.",
+    desc: "Full range of dumbbells, Olympic barbells, power racks and platforms for serious lifting.",
   },
   {
     icon: "machine",
@@ -92,7 +96,7 @@ export const facilities = [
 export const plans = [
   {
     name: "Day Pass",
-    price: "50",
+    price: "10",
     period: "per day",
     tagline: "Just passing through",
     features: ["Full gym access", "All equipment", "No commitment"],
@@ -100,7 +104,7 @@ export const plans = [
   },
   {
     name: "Monthly",
-    price: "250",
+    price: "100",
     period: "per month",
     tagline: "Get consistent",
     features: [
@@ -112,28 +116,65 @@ export const plans = [
     featured: true,
   },
   {
-    name: "Quarterly",
-    price: "600",
-    period: "3 months",
+    name: "3 Months",
+    price: "280",
+    period: "for 3 months",
     tagline: "Best value",
     features: [
       "Everything in Monthly",
-      "1 free PT session / month",
+      "Save AED 20 vs monthly",
       "Diet consultation",
-      "Save AED 150",
+      "Progress tracking",
     ],
     featured: false,
   },
   {
-    name: "Annual",
-    price: "2,000",
-    period: "per year",
-    tagline: "All in",
+    name: "6 Months",
+    price: "500",
+    period: "for 6 months",
+    tagline: "Go all in",
     features: [
-      "Everything in Quarterly",
-      "4 free PT sessions",
-      "Priority booking",
-      "2 months free",
+      "Everything in 3 Months",
+      "Save AED 100",
+      "1 free PT session / month",
+      "Priority support",
+    ],
+    featured: false,
+  },
+] as const;
+
+// Personal Training packages (AED 700–1200)
+export const ptPlans = [
+  {
+    name: "PT Starter",
+    price: "700",
+    period: "per month",
+    sessions: "8 sessions",
+    features: ["8 PT sessions / month", "Custom workout plan", "Form correction"],
+    featured: false,
+  },
+  {
+    name: "PT Pro",
+    price: "950",
+    period: "per month",
+    sessions: "12 sessions",
+    features: [
+      "12 PT sessions / month",
+      "Workout + diet plan",
+      "Bi-weekly progress reviews",
+    ],
+    featured: true,
+  },
+  {
+    name: "PT Elite",
+    price: "1,200",
+    period: "per month",
+    sessions: "16 sessions",
+    features: [
+      "16 PT sessions / month",
+      "Full diet & supplement plan",
+      "Weekly check-ins",
+      "WhatsApp support",
     ],
     featured: false,
   },
@@ -141,22 +182,34 @@ export const plans = [
 
 export const trainers = [
   {
-    name: "Coach Ahmed",
-    role: "Head Strength Coach",
+    name: "Anant Tyagi",
+    role: "Founder & Head Coach",
+    specialty: "Strength · Programming",
+    initials: "AT",
+  },
+  {
+    name: "Maalik",
+    role: "Strength Coach",
     specialty: "Powerlifting · Mass Gain",
-    initials: "AH",
+    initials: "MK",
   },
   {
-    name: "Coach Rizwan",
-    role: "Bodybuilding Specialist",
-    specialty: "Contest Prep · Hypertrophy",
-    initials: "RZ",
+    name: "Vivek Saini",
+    role: "Bodybuilding Coach",
+    specialty: "Hypertrophy · Contest Prep",
+    initials: "VS",
   },
   {
-    name: "Coach Sara",
-    role: "Fat Loss & Conditioning",
-    specialty: "HIIT · Nutrition",
-    initials: "SR",
+    name: "Faraz",
+    role: "Conditioning Coach",
+    specialty: "Fat Loss · HIIT",
+    initials: "FZ",
+  },
+  {
+    name: "Aamir",
+    role: "Functional Coach",
+    specialty: "Mobility · Athletic",
+    initials: "AM",
   },
 ] as const;
 
@@ -164,7 +217,7 @@ export const reviews = [
   {
     name: "Mohammed A.",
     rating: 5,
-    text: "Best hardcore gym in Abu Dhabi. Heavy weights, real atmosphere, and the coaches actually know their stuff. Been training here 2 years.",
+    text: "Best gym around. Heavy weights, real atmosphere, and the coaches actually know their stuff. Been training here 2 years.",
   },
   {
     name: "Vikram S.",
