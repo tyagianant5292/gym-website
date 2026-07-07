@@ -1,15 +1,15 @@
+import Image from "next/image";
 import Reveal from "./Reveal";
 import { site } from "@/lib/site";
 import { InstagramIcon } from "./Icons";
 
-// Placeholder tiles rendered with gradients. Jab real photos aa jaayein,
-// inhe <Image> se replace kar dena — /public/gallery/ me daal do.
+// Real gym photos in /public/gym. Apni photos aane par inhe replace kar dena.
 const tiles = [
-  { span: "sm:col-span-2 sm:row-span-2", label: "Free Weights Floor", hue: 24 },
-  { span: "", label: "Squat Racks", hue: 18 },
-  { span: "", label: "Cable Zone", hue: 30 },
-  { span: "sm:col-span-2", label: "Cardio Deck", hue: 14 },
-  { span: "", label: "Locker Rooms", hue: 22 },
+  { span: "sm:col-span-2 sm:row-span-2", label: "The Floor", src: "/gym/g1.jpg" },
+  { span: "", label: "Free Weights", src: "/gym/g2.jpg" },
+  { span: "", label: "Strength Zone", src: "/gym/g3.jpg" },
+  { span: "sm:col-span-2", label: "Cardio Deck", src: "/gym/g4.jpg" },
+  { span: "", label: "Training Area", src: "/gym/g5.jpg" },
 ];
 
 export default function Gallery() {
@@ -43,14 +43,16 @@ export default function Gallery() {
               delay={i * 60}
               className={`group relative overflow-hidden rounded-2xl border border-border ${t.span}`}
             >
-              <div
-                className="absolute inset-0 stripes transition-transform duration-500 group-hover:scale-105"
-                style={{
-                  background: `linear-gradient(140deg, hsl(${t.hue} 70% 12%), hsl(${t.hue} 60% 6%))`,
-                }}
+              <Image
+                src={t.src}
+                alt={t.label}
+                fill
+                sizes="(max-width: 640px) 50vw, 25vw"
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
               <div className="absolute inset-0 flex items-end p-5">
-                <span className="text-sm font-semibold uppercase tracking-wide text-foreground/80">
+                <span className="text-sm font-semibold uppercase tracking-wide text-white">
                   {t.label}
                 </span>
               </div>

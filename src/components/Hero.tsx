@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { site } from "@/lib/site";
 import { StarIcon, WhatsappIcon } from "./Icons";
 
@@ -5,12 +6,23 @@ export default function Hero() {
   return (
     <section id="top" className="relative flex min-h-[100svh] items-center overflow-hidden">
       {/* Background layers */}
-      <div className="absolute inset-0 -z-20 bg-background" />
+      <Image
+        src="/gym/hero.jpg"
+        alt="Inside the gym"
+        fill
+        priority
+        sizes="100vw"
+        className="absolute inset-0 -z-30 object-cover"
+      />
+      {/* Dark overlays so headline stays readable over the photo */}
+      <div className="absolute inset-0 -z-20 bg-background/70" />
+      <div className="absolute inset-0 -z-20 bg-gradient-to-r from-background via-background/90 to-background/40" />
+      <div className="absolute inset-0 -z-20 bg-gradient-to-t from-background via-transparent to-background/60" />
       <div
-        className="absolute inset-0 -z-10 opacity-90"
+        className="absolute inset-0 -z-10 opacity-80"
         style={{
           background:
-            "radial-gradient(120% 90% at 80% 0%, rgba(249,115,22,0.18), transparent 55%), radial-gradient(90% 80% at 10% 100%, rgba(234,88,12,0.12), transparent 50%)",
+            "radial-gradient(120% 90% at 80% 0%, rgba(249,115,22,0.16), transparent 55%), radial-gradient(90% 80% at 10% 100%, rgba(234,88,12,0.10), transparent 50%)",
         }}
       />
       <div className="stripes absolute inset-0 -z-10" />
